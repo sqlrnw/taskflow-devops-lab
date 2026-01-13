@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    /* لغة JavaScript الناتجة */
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+
+    /* طريقة التحويل */
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+
+
+    "jsx": "react-jsx",
+
+    "lib": ["ES2020", "DOM", "DOM.Iterable"], 
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "noEmit": true,
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src"]
+}
+
